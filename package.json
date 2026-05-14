@@ -1,0 +1,16 @@
+{
+  "name": "dance-feedback-platform",
+  "version": "1.0.0",
+  "description": "MVP platform for structured judge feedback on dance performances.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "check": "node server/server.js --check",
+    "smoke": "node server/smoke-test.js",
+    "report": "node docs/generate-report.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

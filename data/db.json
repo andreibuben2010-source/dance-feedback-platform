@@ -1,0 +1,113 @@
+{
+  "users": [
+    {
+      "id": "u-1",
+      "name": "Алина Морозова",
+      "role": "participant",
+      "email": "alina@example.ru"
+    },
+    {
+      "id": "u-2",
+      "name": "Илья Соколов",
+      "role": "judge",
+      "email": "judge.sokolov@example.ru",
+      "price": 1800,
+      "specialization": "Hip-hop, choreography, musicality"
+    },
+    {
+      "id": "u-3",
+      "name": "Мария Данилова",
+      "role": "judge",
+      "email": "judge.danilova@example.ru",
+      "price": 2200,
+      "specialization": "Jazz-funk, stage presence, technique"
+    },
+    {
+      "id": "u-4",
+      "name": "Администратор платформы",
+      "role": "admin",
+      "email": "admin@example.ru"
+    }
+  ],
+  "events": [
+    {
+      "id": "e-1",
+      "title": "Urban Motion Battle 2026",
+      "date": "2026-04-18",
+      "city": "Москва"
+    }
+  ],
+  "performances": [
+    {
+      "id": "p-1",
+      "participantId": "u-1",
+      "eventId": "e-1",
+      "title": "Solo Showcase: Alina",
+      "category": "Solo Pro-Am",
+      "result": "2 место, финал",
+      "videoUrl": "https://example.com/video/alina-showcase",
+      "videoStatus": "active",
+      "storageUntil": "2026-06-18"
+    }
+  ],
+  "criteria": [
+    "Музыкальность",
+    "Техника",
+    "Артистизм",
+    "Композиция",
+    "Рекомендации к развитию"
+  ],
+  "feedbackRequests": [
+    {
+      "id": "r-1778768636382",
+      "participantId": "u-1",
+      "judgeId": "u-2",
+      "performanceId": "p-1",
+      "status": "completed",
+      "paymentStatus": "paid",
+      "createdAt": "2026-05-14T14:23:56.382Z",
+      "dueAt": "2026-05-17T14:23:56.382Z",
+      "participantQuestion": "Музыкальность хочу, делай",
+      "amount": 1800,
+      "feedback": {
+        "Музыкальность": "1",
+        "Техника": "2",
+        "Артистизм": "3",
+        "Композиция": "4",
+        "Рекомендации к развитию": "5"
+      },
+      "completedAt": "2026-05-14T14:24:41.381Z"
+    },
+    {
+      "id": "r-1",
+      "participantId": "u-1",
+      "judgeId": "u-2",
+      "performanceId": "p-1",
+      "status": "completed",
+      "paymentStatus": "paid",
+      "createdAt": "2026-05-01T10:30:00.000Z",
+      "dueAt": "2026-05-04T10:30:00.000Z",
+      "participantQuestion": "Хочу понять, почему не хватило до первого места и что улучшить к следующему батлу.",
+      "feedback": {
+        "Музыкальность": "Сильная работа с акцентами, но в середине трека часть движений не совпала с изменением ритма.",
+        "Техника": "База уверенная, стоит усилить чистоту стоп и контроль корпуса на быстрых переходах.",
+        "Артистизм": "Образ читается хорошо, контакт с залом можно сделать более устойчивым.",
+        "Композиция": "Начало и финал сильные, центральный фрагмент требует большей динамической разницы.",
+        "Рекомендации к развитию": "Добавить тренировку музыкальных пауз и снять повторное видео через две недели."
+      },
+      "completedAt": "2026-05-02T14:15:00.000Z"
+    },
+    {
+      "id": "r-2",
+      "participantId": "u-1",
+      "judgeId": "u-3",
+      "performanceId": "p-1",
+      "status": "completed",
+      "paymentStatus": "paid",
+      "createdAt": "2026-05-12T09:10:00.000Z",
+      "dueAt": "2026-05-15T09:10:00.000Z",
+      "participantQuestion": "Прошу отдельно оценить сценическое присутствие и композицию.",
+      "feedback": {}
+    }
+  ]
+}
